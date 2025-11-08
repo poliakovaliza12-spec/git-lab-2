@@ -1,0 +1,4 @@
+1. Основи Git та GitHub
+2. Розробка на C++
+3. JavaScript та React
+4. Робота з API
